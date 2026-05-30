@@ -1,0 +1,7 @@
+interface:
+  display_name: "Codex Remote Control Reset"
+  short_description: "Clear revoked remote-control state."
+  default_prompt: "Use $codex-remote-control-reset to diagnose a Codex Desktop remote-control failure and clear local enrollment state after Codex exits."
+
+policy:
+  allow_implicit_invocation: true
